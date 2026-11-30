@@ -1,0 +1,3 @@
+{"image": "sample_001.jpg", "boxes": [{"cls": "rodent", "xyxy": [12, 11, 41, 31], "score": 0.91}]}
+{"image": "sample_002.jpg", "boxes": [{"cls": "bird", "xyxy": [101, 52, 131, 79], "score": 0.88}]}
+{"image": "sample_003.jpg", "boxes": [{"cls": "rodent", "xyxy": [300, 300, 320, 315], "score": 0.40}]}
